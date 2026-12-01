@@ -277,12 +277,30 @@ header.page-header h1::after,.hero-title::after,
   margin-top: 1.2rem;
 }
 
-/* Remove extra spacing on mobile */
+/* spacing on mobile */
 @media (max-width: 540px) {
   .founder .headshot {
     margin-top: 0;
   }
 }
+
+
+/* headshot on mobile */
+@media (max-width: 640px) {
+  .founder .headshot {
+    width: 110px !important;
+    height: 110px !important;
+    max-width: 110px !important;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 12px;
+    float: left;
+    margin: 0 14px 8px 0;
+    flex-shrink: 0;
+  }
+}
+
 
 /* illumination effect */
 .card,.deliverable-tile,.highlight-link,.cta,.button-glow {
